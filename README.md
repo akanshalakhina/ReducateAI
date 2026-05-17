@@ -1,12 +1,5 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# o# 🚀 JGUNI Landing Page Redesign
+# 🚀 JGUNI Landing Page Redesign
 
 A modern, responsive, and visually engaging landing page redesign inspired by JGUNI, built using **Next.js** and **Tailwind CSS**.
 
@@ -16,7 +9,7 @@ This project focuses on delivering a premium UI/UX experience with smooth animat
 
 ## ✨ Live Demo
 
-🔗 Live Website: https://your-vercel-link.vercel.app
+🔗 Live Website:https://reducate-ai-one.vercel.app/
 
 ---
 
