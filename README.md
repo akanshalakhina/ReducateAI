@@ -1,5 +1,5 @@
 
-# 🚀 JGUNI Landing Page Redesign
+# 🚀 REDUCATEAI Landing Page Redesign
 
 A modern, responsive, and visually engaging landing page redesign inspired by JGUNI, built using **Next.js** and **Tailwind CSS**.
 
@@ -104,20 +104,3 @@ utils/
 
 ---
 
-
-### Tech Stack
-Next.js + Tailwind CSS
-
-
----
-
-
-# 📜 License
-
-This project is created for educational and internship assignment purposes only.
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
